@@ -1,0 +1,27 @@
+# Weiterleitungen von der alten WordPress Seite (SEO Umzugsplan, Phase 1)
+# Alle 301, jeweils in einem Schritt auf eine Seite mit Status 200.
+
+RewriteEngine On
+
+# Bei Livegang aktivieren, wenn sowohl ergotherapie-in-muenchen.de als auch
+# www.ergotherapie-in-muenchen.de in Deploy Now verbunden sind:
+# www auf die Version ohne www umleiten (wie bisher in der Sitemap).
+# RewriteCond %{HTTP_HOST} ^www\.ergotherapie-in-muenchen\.de$ [NC]
+# RewriteRule ^(.*)$ https://ergotherapie-in-muenchen.de/$1 [R=301,L]
+
+RewriteRule ^behandlung-kinder/?$ /ergotherapie-kinder/ [R=301,L]
+RewriteRule ^behandlung-neurologische-patienten/?$ /ergotherapie-erwachsene/ [R=301,L]
+RewriteRule ^ergotherapie-hausbesuch/?$ /hausbesuche/ [R=301,L]
+RewriteRule ^ergotherapie-rezept/?$ /ablauf-und-kosten/ [R=301,L]
+RewriteRule ^online-ergotherapie/?$ /elternberatung/#online [R=301,L,NE]
+RewriteRule ^startseite/impressum/?$ /impressum/ [R=301,L]
+RewriteRule ^startseite/?$ / [R=301,L]
+RewriteRule ^privacy-policy/?$ /datenschutz/ [R=301,L]
+
+# Alte WordPress Pfade ohne Gegenstück auf die Startseite
+RewriteRule ^(feed|comments/feed|wp-login\.php|wp-admin)(/.*)?$ / [R=301,L]
+
+# /, /was-ist-ergotherapie/ und /kontakt/ behalten ihren Pfad.
+# Aufrufe ohne Schrägstrich am Ende (z. B. /kontakt) ergänzt der Webserver selbst.
+
+ErrorDocument 404 /404.html
