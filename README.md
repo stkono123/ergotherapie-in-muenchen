@@ -6,16 +6,24 @@ Reine statische Website aus HTML und CSS. Es gibt keinen Build Schritt: Jede Dat
 
 ## Aufbau
 
-- `index.html`: Startseite
-- `impressum/index.html`: Impressum, erreichbar unter /impressum/
-- `datenschutz/index.html`: Datenschutzerklärung, erreichbar unter /datenschutz/
-- `assets/img/`: Logo und Portrait
-- `assets/fonts/`: Schrift Lato, lokal eingebunden (keine Verbindung zu Google Fonts)
+Jede Seite ist ein Ordner mit einer index.html, die Adresse ist also der Ordnername (z. B. /ergotherapie-kinder/).
 
-Alle Pfade sind relativ, die Seiten lassen sich also auch direkt im Browser öffnen.
+- `index.html`: Startseite
+- `ergotherapie-kinder/`, `ergotherapie-erwachsene/`, `elternberatung/`, `hausbesuche/`: Angebot
+- `ueber-mich/`, `ablauf-und-kosten/`, `was-ist-ergotherapie/`, `ergotherapie-schwabing/`, `kontakt/`: Praxisinfo
+- `impressum/`, `datenschutz/`: Rechtliches
+- `404.html`: Fehlerseite
+- `assets/css/site.css`: Gemeinsames Stylesheet für alle Seiten (Farben, Schrift, Bausteine)
+- `assets/img/`: Logo, Portrait, Favicon
+- `assets/fonts/`: Schrift Lato, lokal eingebunden (keine Verbindung zu Google Fonts)
+- `.htaccess`: 301 Weiterleitungen von den alten WordPress Adressen
+- `sitemap.xml`, `robots.txt`
+
+Header, Navigation und Footer stehen in jeder Seite einzeln. Wer einen Menüpunkt ändert, muss das in allen index.html Dateien tun.
 
 ## Stand
 
-- Alle Seiten tragen vorerst `noindex, nofollow`, solange die alte Seite noch läuft. Vor dem Umzug entfernen.
-- Pinke Prüfhinweis Boxen in Impressum und Datenschutz markieren offene rechtliche Punkte. Vor dem Livegang klären und entfernen.
-- Weitere Unterseiten (Kinder, Erwachsene, Elternberatung usw.) folgen nach Freigabe der Seitenstruktur.
+- Alle Seiten tragen vorerst `noindex, nofollow`, solange die alte Seite noch läuft. Beim Livegang entfernen.
+- Pinke Prüfhinweis Boxen markieren offene Punkte (rechtlich und inhaltlich). Vor dem Livegang klären und entfernen.
+- In der `.htaccess` ist die Umleitung von www auf die Adresse ohne www vorbereitet, aber auskommentiert. Erst aktivieren, wenn beide Varianten in Deploy Now verbunden sind.
+- Phase 2 Themenseiten (ADHS, LRS, Schlaganfall usw.) folgen nach dem Livegang.

@@ -4,116 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ergotherapie in München · Privatpraxis Steffie Konopatzki</title>
-<meta name="description" content="Private Ergotherapie in München für Kinder und Erwachsene sowie Elternberatung und Entwicklungsbegleitung. Schulstart-Check, Entwicklungsberatung, Lernberatung. Für Schwabing, Maxvorstadt und Nymphenburg.">
-<style>
-@font-face{font-family:Lato;font-style:normal;font-weight:300;font-display:swap;src:url(assets/fonts/lato-300.woff2) format('woff2')}
-@font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/lato-400.woff2) format('woff2')}
-@font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/lato-700.woff2) format('woff2')}
-:root{--taupe:#b5a294;--cream:#f6f1ec;--dark:#3a312b;--dark2:#5a4c43;--pink:#ff2e93;--line:#e4dad1}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Lato,system-ui,sans-serif;background:var(--cream);color:var(--dark);line-height:1.7;text-align:left}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
-.dot{color:var(--pink)}
-.rauten{height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16'%3E%3Cpath d='M0 8 L16 0 L32 8 L16 16 Z' fill='%23b5a294' fill-opacity='.45'/%3E%3C/svg%3E") repeat-x}
-header{position:relative;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
-header .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;gap:20px}
-.navrow{border-top:1px solid var(--line)}
-.navrow nav{padding:14px 0}
-header img{height:170px;width:auto}
-nav{display:flex;gap:26px;font-size:15px;color:var(--dark2)}
-nav a.on{color:var(--dark);font-weight:700}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--dark);color:var(--cream);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px}
-.btn i{width:8px;height:8px;border-radius:50%;background:var(--pink);display:block}
-.btn.light{background:transparent;color:var(--dark);border:1px solid var(--taupe)}
-.hero{position:relative;overflow:hidden;padding:100px 0 110px}
-.hero .c1,.hero .c2,.hero .c3{position:absolute;border-radius:50%;z-index:0}
-.hero .c1{width:520px;height:520px;background:var(--taupe);opacity:.35;right:-120px;top:-140px}
-.hero .c2{width:300px;height:300px;background:var(--taupe);opacity:.55;right:220px;bottom:-120px}
-.hero .c3{width:22px;height:22px;background:var(--pink);right:330px;top:150px}
-.hero .wrap{position:relative;z-index:1}
-.eyebrow{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--dark2)}
-.eyebrow:before{content:"";width:40px;height:2px;background:var(--pink)}
-.hero h1{font-weight:300;font-size:clamp(44px,6vw,82px);line-height:1.05;margin:26px 0 26px;max-width:760px}
-.hero p{font-size:19px;color:var(--dark2);max-width:580px;margin-bottom:38px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-section{padding:110px 0}
-h2{font-weight:300;font-size:clamp(34px,4vw,50px);line-height:1.15;margin-bottom:20px}
-.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--dark2);margin-bottom:14px}
-.lead{font-size:18px;color:var(--dark2);max-width:660px}
-.pillars-sec{padding:0 0 110px}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.pillar{background:#fff;border-radius:20px;padding:34px 30px 32px;display:block;transition:transform .2s}
-.pillar:hover{transform:translateY(-3px)}
-.pillar svg{width:96px;height:70px;margin-bottom:18px}
-.pillar h3{font-size:21px;line-height:1.35;margin-bottom:6px}
-.pillar p{color:var(--dark2);font-size:15px}
-.pillar span{display:inline-block;margin-top:16px;font-weight:700;font-size:14px;border-bottom:2px solid var(--pink)}
-.about{display:grid;grid-template-columns:.9fr 1.2fr;gap:80px;align-items:center}
-.portrait{position:relative;max-width:440px;margin:30px}
-.round{border-radius:50%;overflow:hidden;aspect-ratio:1/1;background:var(--taupe)}
-.swirl{position:absolute;left:-10%;top:-10%;width:120%;height:120%;pointer-events:none;overflow:visible}
-.round img{width:100%;height:100%;object-fit:cover;object-position:51% 30%}
-.quote{margin-top:30px;padding-left:22px;border-left:2px solid var(--pink);font-size:20px;font-weight:300;font-style:italic}
-.quote small{display:block;font-style:normal;font-size:13px;color:var(--dark2);margin-top:6px}
-.white{background:#fff}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:50px}
-.card{background:var(--cream);border-radius:20px;padding:38px 36px 40px}
-.card h3{font-weight:700;font-size:24px;margin-bottom:8px}
-.tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:99px;border:1px solid var(--pink);margin-bottom:18px}
-.card ul{list-style:none;margin-top:16px}
-.card li{padding:9px 0 9px 22px;border-bottom:1px solid var(--line);position:relative}
-.card li:before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;transform:rotate(45deg);background:var(--taupe)}
-.beratung .claim{font-weight:300;font-size:clamp(26px,3vw,36px);line-height:1.3;margin:6px 0 22px}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
-.topic{background:#fff;border-radius:18px;padding:30px}
-.topic b{display:block;color:var(--pink);font-size:13px;letter-spacing:.15em;margin-bottom:8px}
-.topic h3{font-size:19px;line-height:1.35;margin-bottom:6px}
-.topic .q{font-style:italic;color:var(--dark);margin-bottom:8px}
-.topic p{font-size:15px;color:var(--dark2)}
-.offers{margin-top:70px}
-.offers h3{font-weight:300;font-size:30px;margin-bottom:8px}
-table{width:100%;border-collapse:collapse;margin-top:26px;background:#fff;border-radius:18px;overflow:hidden}
-th,td{text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
-th{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--dark2);font-weight:700;background:#fbf8f5}
-td:first-child{font-weight:700;white-space:nowrap}
-td:nth-child(2){white-space:nowrap;color:var(--dark2)}
-tr:last-child td{border-bottom:0}
-.hint{margin-top:24px;font-size:13px;color:var(--dark2);max-width:820px;padding-left:16px;border-left:2px solid var(--taupe)}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:50px}
-.step{border-top:2px solid var(--taupe);padding-top:22px}
-.step b{display:block;font-size:13px;letter-spacing:.15em;color:var(--dark2);margin-bottom:10px}
-.step h4{font-size:18px;line-height:1.35;margin-bottom:8px}
-.step p{color:var(--dark2);font-size:15px}
-.note{margin-top:46px;font-size:15px;color:var(--dark2);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.note:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink)}
-.seo{background:var(--taupe);color:var(--dark)}
-.seo .lead{color:var(--dark)}
-.districts{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
-.district{background:var(--cream);border-radius:18px;padding:32px}
-.district h3{font-size:21px;margin-bottom:10px}
-.district p{font-size:15px;color:var(--dark2);margin-bottom:18px}
-.district a{font-weight:700;font-size:14px;border-bottom:2px solid var(--pink);padding-bottom:2px}
-.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:start}
-.cbox{background:#fff;border-radius:20px;padding:40px}
-.cbox dl{display:grid;grid-template-columns:120px 1fr;gap:14px 20px;font-size:16px}
-.cbox dt{color:var(--dark2);font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
-footer{background:var(--dark);color:var(--cream);padding:50px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{opacity:.75}
-@media(max-width:1000px){.steps{grid-template-columns:1fr 1fr 1fr}.topics{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){nav{flex-wrap:wrap;gap:6px 18px;font-size:14px}.about,.cards,.contact,.pillars,.districts,.topics{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}header img{height:110px}td:first-child,td:nth-child(2){white-space:normal}th,td{padding:14px}}
-</style>
+<title>Ergotherapie München · Privatpraxis für Kinder und Erwachsene</title>
+<meta name="description" content="Private Ergotherapie in München Schwabing für Kinder und Erwachsene sowie Elternberatung. ADHS, LRS, Motorik, Schlaganfall, Parkinson, MS. Hausbesuche für Erwachsene.">
+<link rel="canonical" href="https://ergotherapie-in-muenchen.de/">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalBusiness",
+ "name": "Ergotherapie in München, Privatpraxis Steffie Konopatzki",
+ "url": "https://ergotherapie-in-muenchen.de/",
+ "telephone": "+4915732428718",
+ "email": "ergo@konopatzki.com",
+ "image": "https://ergotherapie-in-muenchen.de/assets/img/logo-ergotherapie-muenchen.png",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Herzogstraße 77",
+  "postalCode": "80796",
+  "addressLocality": "München",
+  "addressRegion": "Bayern",
+  "addressCountry": "DE"
+ },
+ "areaServed": [
+  "Schwabing",
+  "Maxvorstadt",
+  "Nymphenburg",
+  "München"
+ ],
+ "medicalSpecialty": "Occupational therapy",
+ "founder": {
+  "@type": "Person",
+  "name": "Steffie Konopatzki",
+  "jobTitle": "Ergotherapeutin"
+ }
+}
+</script>
 </head>
 <body>
 <header>
 <div class="wrap top">
-<a href="#"><img src="assets/img/logo-ergotherapie-muenchen.png" alt="Ergotherapie in München, Privatpraxis für Kinder und Erwachsene"></a>
-<a class="btn" href="#kontakt"><i></i>Termin anfragen</a>
+<a href="./"><img src="assets/img/logo-ergotherapie-muenchen.png" alt="Ergotherapie in München, Privatpraxis für Kinder und Erwachsene"></a>
+<a class="btn" href="kontakt/"><i></i>Termin anfragen</a>
 </div>
-<div class="navrow"><div class="wrap"><nav><a class="on" href="#">Start</a><a href="#leistungen">Kinder</a><a href="#leistungen">Erwachsene</a><a href="#beratung">Elternberatung</a><a href="#ueber">Über mich</a><a href="#kontakt">Kontakt</a></nav></div></div>
+<div class="navrow"><div class="wrap"><nav><a class="on" href="./">Start</a><a href="ergotherapie-kinder/">Kinder</a><a href="ergotherapie-erwachsene/">Erwachsene</a><a href="elternberatung/">Elternberatung</a><a href="ablauf-und-kosten/">Ablauf & Kosten</a><a href="ueber-mich/">Über mich</a><a href="kontakt/">Kontakt</a></nav></div></div>
 </header>
 
 <div class="hero">
@@ -122,20 +56,20 @@ footer a{opacity:.75}
 <div class="eyebrow">Privatpraxis · München</div>
 <h1>Hilf mir, es selbst zu tun<span class="dot">.</span></h1>
 <p>Ergotherapie für Kinder und Erwachsene in München sowie Beratung für Eltern. Mit Zeit, Ruhe und einem Blick für das, was im Alltag wirklich zählt.</p>
-<div class="cta"><a class="btn" href="#kontakt"><i></i>Termin anfragen</a><a class="btn light" href="#angebot">Mein Angebot</a></div>
+<div class="cta"><a class="btn" href="kontakt/"><i></i>Termin anfragen</a><a class="btn light" href="#angebot">Mein Angebot</a></div>
 </div>
 </div>
 
 <section class="pillars-sec" id="angebot">
 <div class="wrap">
 <div class="pillars">
-<a class="pillar" href="#leistungen">
+<a class="pillar" href="ergotherapie-kinder/">
 <svg viewBox="0 0 96 70"><circle cx="34" cy="38" r="26" fill="#b5a294"/><circle cx="58" cy="44" r="18" fill="#b5a294" fill-opacity=".5"/><circle cx="62" cy="14" r="8" fill="#ff2e93"/></svg>
 <h3>Ergotherapie für Kinder</h3><p>Entwicklung und Förderung</p><span>Mehr erfahren</span></a>
-<a class="pillar" href="#leistungen">
+<a class="pillar" href="ergotherapie-erwachsene/">
 <svg viewBox="0 0 96 70"><circle cx="34" cy="38" r="24" fill="none" stroke="#3a312b" stroke-width="1.5"/><circle cx="48" cy="36" r="26" fill="none" stroke="#b5a294" stroke-width="2"/><circle cx="72" cy="14" r="8" fill="#ff2e93"/></svg>
 <h3>Ergotherapie für Erwachsene</h3><p>Neurologie und Rehabilitation</p><span>Mehr erfahren</span></a>
-<a class="pillar" href="#beratung">
+<a class="pillar" href="elternberatung/">
 <svg viewBox="0 0 96 70"><circle cx="18" cy="48" r="12" fill="#b5a294"/><circle cx="44" cy="40" r="20" fill="#b5a294" fill-opacity=".6"/><circle cx="62" cy="28" r="22" fill="none" stroke="#3a312b" stroke-width="1.5"/><circle cx="62" cy="28" r="7" fill="#ff2e93"/></svg>
 <h3>Elternberatung &amp; Entwicklungsbegleitung</h3><p>Orientierung und Sicherheit</p><span>Mehr erfahren</span></a>
 </div>
@@ -159,6 +93,7 @@ footer a{opacity:.75}
 <p class="lead">Ich bin Ergotherapeutin mit eigener Privatpraxis in München. Ich begleite Kinder, die ihren Weg in Schule und Alltag finden wollen, Erwachsene, die nach einer neurologischen Erkrankung wieder selbstständiger werden möchten, und Eltern, die sich Orientierung wünschen.</p>
 <p class="lead" style="margin-top:16px">Jede Therapie beginnt mit Zuhören. Gemeinsam setzen wir Ziele, die zu Ihrem Leben passen.</p>
 <div class="quote">„Hilf mir, es selbst zu tun.“<small>Maria Montessori</small></div>
+<a class="more" href="ueber-mich/">Mehr über mich</a>
 </div>
 </div>
 </section>
@@ -181,6 +116,7 @@ footer a{opacity:.75}
 <li>Auditive und visuelle Wahrnehmungsstörungen</li>
 <li>Grobmotorische und feinmotorische Störungen</li>
 </ul>
+<a class="more" href="ergotherapie-kinder/">Mehr zur Ergotherapie für Kinder</a>
 </div>
 <div class="card" id="erwachsene">
 <span class="tag">Hausbesuche möglich</span>
@@ -193,6 +129,7 @@ footer a{opacity:.75}
 <li>Schlaganfall</li>
 <li>Weitere neurologische Erkrankungen</li>
 </ul>
+<a class="more" href="ergotherapie-erwachsene/">Mehr zur Ergotherapie für Erwachsene</a> <a class="more" style="margin-left:18px" href="hausbesuche/">Hausbesuche</a>
 </div>
 </div>
 </div>
@@ -227,6 +164,7 @@ footer a{opacity:.75}
 </tbody>
 </table>
 <p class="hint">Die Beratungsangebote sind Selbstzahlerleistungen außerhalb der ärztlich verordneten Therapie. Sie dienen der Orientierung und Förderung und ersetzen keine ärztliche Diagnostik oder Behandlung. Der Schulstart-Check ersetzt nicht die Schuleingangsuntersuchung und nicht die Entscheidung der Schule über die Aufnahme.</p>
+<a class="more" href="elternberatung/">Alle Beratungsangebote im Detail</a>
 </div>
 </div>
 </section>
@@ -242,6 +180,7 @@ footer a{opacity:.75}
 <div class="step"><b>04</b><h4>Ziele festlegen</h4><p>Gemeinsam legen wir fest, woran wir arbeiten.</p></div>
 <div class="step"><b>05</b><h4>Therapie</h4><p>Kinder kommen in die Praxis. Erwachsene behandle ich auf Wunsch auch zu Hause.</p></div>
 </div>
+<a class="more" href="ablauf-und-kosten/">Ablauf, Rezept und Kosten</a>
 <div class="note">Für Privatpatienten und Selbstzahler · Hausbesuche für Erwachsene · Schreibberatung auch ohne Verordnung</div>
 </div>
 </section>
@@ -252,9 +191,9 @@ footer a{opacity:.75}
 <h2>Ergotherapie und Elternberatung in Schwabing, Maxvorstadt und Nymphenburg<span class="dot">.</span></h2>
 <p class="lead">Ich begleite Familien und Erwachsene aus Schwabing, der Maxvorstadt und Nymphenburg. Für Erwachsene sind Hausbesuche nach Absprache möglich. Die Elternberatung gibt es auch online.</p>
 <div class="districts">
-<div class="district"><h3>Ergotherapie in Schwabing</h3><p>Für Kinder mit ADHS, LRS oder Konzentrationsproblemen, für Erwachsene mit neurologischen Erkrankungen und Elternberatung in Schwabing.</p><a href="#">Mehr zu Schwabing</a></div>
-<div class="district"><h3>Ergotherapie in der Maxvorstadt</h3><p>Private Ergotherapie zwischen Uni und Pinakotheken. Lernberatung und Schulstart-Check für Familien aus der Maxvorstadt.</p><a href="#">Mehr zur Maxvorstadt</a></div>
-<div class="district"><h3>Ergotherapie in Nymphenburg</h3><p>Ergotherapie bei Parkinson, Demenz, MS oder nach einem Schlaganfall. Entwicklungsberatung für Kinder in Nymphenburg.</p><a href="#">Mehr zu Nymphenburg</a></div>
+<div class="district"><h3>Ergotherapie in Schwabing</h3><p>Für Kinder mit ADHS, LRS oder Konzentrationsproblemen, für Erwachsene mit neurologischen Erkrankungen und Elternberatung in Schwabing.</p><a href="ergotherapie-schwabing/">Mehr zu Schwabing</a></div>
+<div class="district"><h3>Ergotherapie in der Maxvorstadt</h3><p>Private Ergotherapie zwischen Uni und Pinakotheken. Lernberatung und Schulstart-Check für Familien aus der Maxvorstadt.</p></div>
+<div class="district"><h3>Ergotherapie in Nymphenburg</h3><p>Ergotherapie bei Parkinson, Demenz, MS oder nach einem Schlaganfall. Entwicklungsberatung für Kinder in Nymphenburg.</p></div>
 </div>
 </div>
 </section>
@@ -268,21 +207,27 @@ footer a{opacity:.75}
 </div>
 <div class="cbox">
 <dl>
-<dt>Telefon</dt><dd>0157 3242 8718</dd>
-<dt>WhatsApp</dt><dd>0157 3242 8718</dd>
-<dt>E-Mail</dt><dd>ergo@konopatzki.com</dd>
+<dt>Telefon</dt><dd><a href="tel:+4915732428718">0157 3242 8718</a></dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/4915732428718">0157 3242 8718</a></dd>
+<dt>E-Mail</dt><dd><a href="mailto:ergo@konopatzki.com">ergo@konopatzki.com</a></dd>
 <dt>Praxis</dt><dd>Herzogstraße 77, 80796 München</dd>
 <dt>Patienten</dt><dd>Privat versichert und Selbstzahler</dd>
 </dl>
 </div>
 </div>
 </section>
-
 <div class="rauten"></div>
 <footer>
 <div class="wrap">
-<span>© Ergotherapie in München · Privatpraxis Steffie Konopatzki</span>
+<div class="cols">
+<div><h4>Praxis</h4><address>Ergotherapie in München<br>Privatpraxis Steffie Konopatzki<br>Herzogstraße 77<br>80796 München</address><p style="margin-top:12px"><a href="tel:+4915732428718">0157 3242 8718</a><br><a href="mailto:ergo@konopatzki.com">ergo@konopatzki.com</a></p></div>
+<div><h4>Angebot</h4><ul><li><a href="ergotherapie-kinder/">Ergotherapie für Kinder</a></li><li><a href="ergotherapie-erwachsene/">Ergotherapie für Erwachsene</a></li><li><a href="elternberatung/">Elternberatung</a></li><li><a href="hausbesuche/">Hausbesuche</a></li><li><a href="ergotherapie-schwabing/">Ergotherapie in Schwabing</a></li></ul></div>
+<div><h4>Praxisinfo</h4><ul><li><a href="ueber-mich/">Über mich</a></li><li><a href="ablauf-und-kosten/">Ablauf, Rezept & Kosten</a></li><li><a href="was-ist-ergotherapie/">Was ist Ergotherapie?</a></li><li><a href="kontakt/">Kontakt</a></li></ul></div>
+</div>
+<div class="bottom">
+<span>© Ergotherapie in München · Privatpraxis Steffie Konopatzki · Nur Privatpatienten und Selbstzahler</span>
 <span><a href="impressum/">Impressum</a> · <a href="datenschutz/">Datenschutz</a></span>
+</div>
 </div>
 </footer>
 </body>
