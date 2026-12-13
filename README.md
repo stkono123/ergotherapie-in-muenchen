@@ -1,6 +1,6 @@
 # Ergotherapie in München
 
-Website der Privatpraxis von Steffie Konopatzki, Herzogstraße 77, 80796 München.
+Website der Privatpraxis von Stefanie Konopatzki, Herzogstraße 77, 80796 München.
 
 Reine statische Website aus HTML und CSS. Es gibt keinen Build Schritt: Jede Datei wird so ausgeliefert, wie sie im Repository liegt. Gehostet wird über IONOS Deploy Now auf www.ergotherapie-in-muenchen.de.
 
