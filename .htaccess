@@ -3,11 +3,9 @@
 
 RewriteEngine On
 
-# Bei Livegang aktivieren, wenn sowohl ergotherapie-in-muenchen.de als auch
-# www.ergotherapie-in-muenchen.de in Deploy Now verbunden sind:
-# www auf die Version ohne www umleiten (wie bisher in der Sitemap).
-# RewriteCond %{HTTP_HOST} ^www\.ergotherapie-in-muenchen\.de$ [NC]
-# RewriteRule ^(.*)$ https://ergotherapie-in-muenchen.de/$1 [R=301,L]
+# www auf die Version ohne www umleiten (wie bisher in der Sitemap). Aktiv seit Livegang 13.12.2026.
+RewriteCond %{HTTP_HOST} ^www\.ergotherapie-in-muenchen\.de$ [NC]
+RewriteRule ^(.*)$ https://ergotherapie-in-muenchen.de/$1 [R=301,L]
 
 RewriteRule ^behandlung-kinder/?$ /ergotherapie-kinder/ [R=301,L]
 RewriteRule ^behandlung-neurologische-patienten/?$ /ergotherapie-erwachsene/ [R=301,L]
