@@ -14,7 +14,7 @@ Jede Seite ist ein Ordner mit einer index.html, die Adresse ist also der Ordnern
 - `impressum/`, `datenschutz/`: Rechtliches
 - `404.html`: Fehlerseite
 - `assets/css/site.css`: Gemeinsames Stylesheet für alle Seiten (Farben, Schrift, Bausteine)
-- `assets/img/`: Logo, Portrait, Favicon
+- `assets/img/`: Logo, Portrait, Favicon Set (SVG, Apple Touch Icon, 192 und 512 px), dazu `favicon.ico` und `site.webmanifest` im Hauptordner
 - `assets/fonts/`: Schrift Lato, lokal eingebunden (keine Verbindung zu Google Fonts)
 - `.htaccess`: 301 Weiterleitungen von den alten WordPress Adressen
 - `sitemap.xml`, `robots.txt`
