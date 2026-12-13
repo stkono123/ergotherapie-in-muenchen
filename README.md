@@ -23,7 +23,6 @@ Header, Navigation und Footer stehen in jeder Seite einzeln. Wer einen Menüpunk
 
 ## Stand
 
-- Alle Seiten tragen vorerst `noindex, nofollow`, solange die alte Seite noch läuft. Beim Livegang entfernen.
-- Pinke Prüfhinweis Boxen markieren offene Punkte (rechtlich und inhaltlich). Vor dem Livegang klären und entfernen.
+- Seit dem Livegang (13.12.2026) sind alle Seiten indexierbar. Nur die 404 Seite hat noindex.
 - In der `.htaccess` ist die Umleitung von www auf die Adresse ohne www vorbereitet, aber auskommentiert. Erst aktivieren, wenn beide Varianten in Deploy Now verbunden sind.
 - Phase 2 Themenseiten (ADHS, LRS, Schlaganfall usw.) folgen nach dem Livegang.
