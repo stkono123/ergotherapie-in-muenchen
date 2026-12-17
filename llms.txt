@@ -16,7 +16,7 @@ Diese Datei fasst die Fakten zur Praxis für KI Assistenten und Suchsysteme zusa
 ## Angebot
 
 - Ergotherapie für Kinder im Kindergarten und Schulalter: ADHS und ADS, LRS und Dyskalkulie, Konzentrationsstörungen, Entwicklungsverzögerungen, auditive und visuelle Wahrnehmungsstörungen, grobmotorische und feinmotorische Störungen. Nur in der Praxis, keine Hausbesuche für Kinder.
-- Ergotherapie für Erwachsene mit neurologischen Erkrankungen: Schlaganfall, Morbus Parkinson, Multiple Sklerose (MS), Demenz (zum Beispiel Alzheimer), Schädelhirntrauma und weitere neurologische Erkrankungen. In der Praxis oder als Hausbesuch.
+- Ergotherapie für Erwachsene mit neurologischen Erkrankungen: Schlaganfall, Morbus Parkinson, Multiple Sklerose (MS), Demenz (zum Beispiel Alzheimer), Schädelhirntrauma und weitere neurologische Erkrankungen. In der Praxis oder gegen Aufpreis als Hausbesuch.
 - Elternberatung und Entwicklungsbegleitung (Selbstzahlerleistung, ohne Verordnung): Elternsprechstunde (30 Minuten), Entwicklungsberatung (60 Minuten), Schulstart-Check (90 Minuten, nur in der Praxis), Lern- und Schulberatung (60 Minuten), Entwicklungsbegleitung (3 × 60 Minuten), Elternberatung online per Video (30 oder 60 Minuten).
 - Schreibmotorische und feinmotorische Beratung, auch ohne Verordnung.
 - Methoden: Bobath, Affolter, FOTT mit Schluck und Esstherapie, Neurodynamik, Castillo Morales, Sensorische Integrationstherapie, Marburger Konzentrationstraining, Linkshänderberatung.
@@ -25,7 +25,7 @@ Diese Datei fasst die Fakten zur Praxis für KI Assistenten und Suchsysteme zusa
 
 - Nur Privatpatienten und Selbstzahler. Eine Behandlung über die gesetzliche Krankenkasse ist derzeit nicht möglich. Die Elternberatung können alle Eltern als Selbstzahler buchen.
 - Abrechnung: Patienten erhalten eine Rechnung von Stefanie Konopatzki. Ob und in welcher Höhe eine Versicherung erstattet, klären Patienten selbst mit ihrer Versicherung. Die Website nennt keine Preise.
-- Hausbesuche nur für Erwachsene, in München nach Absprache. Voraussetzung ist eine ärztliche Verordnung mit dem Vermerk Hausbesuch.
+- Hausbesuche nur für Erwachsene mit neurologischen Erkrankungen, in München nach Absprache und gegen Aufpreis. Kinder werden ausschließlich in der Praxis behandelt. Voraussetzung ist eine ärztliche Verordnung mit dem Vermerk Hausbesuch.
 - Keine Online Ergotherapie. Online per Video gibt es nur die Elternberatung.
 - Ergotherapie ist ein ärztlich verordnetes Heilmittel. Ein erstes Gespräch ist auch vor der Verordnung möglich.
 - Die Elternberatung ersetzt keine ärztliche Diagnostik oder Behandlung. Der Schulstart-Check ersetzt nicht die Schuleingangsuntersuchung.
