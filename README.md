@@ -11,13 +11,14 @@ Jede Seite ist ein Ordner mit einer index.html, die Adresse ist also der Ordnern
 - `index.html`: Startseite
 - `ergotherapie-kinder/`, `ergotherapie-erwachsene/`, `elternberatung/`, `hausbesuche/`: Angebot
 - `ueber-mich/`, `ablauf-und-kosten/`, `was-ist-ergotherapie/`, `ergotherapie-schwabing/`, `kontakt/`: Praxisinfo
+- `praxis-auf-einen-blick/`: Faktenseite für Menschen und KI Assistenten mit strukturierten Daten (schema.org MedicalBusiness, Person, FAQPage). Ändern sich Fakten, bitte hier und in `llms.txt` mitpflegen.
 - `impressum/`, `datenschutz/`: Rechtliches
 - `404.html`: Fehlerseite
 - `assets/css/site.css`: Gemeinsames Stylesheet für alle Seiten (Farben, Schrift, Bausteine)
 - `assets/img/`: Logo, Portrait, Favicon Set (SVG, Apple Touch Icon, 192 und 512 px), dazu `favicon.ico` und `site.webmanifest` im Hauptordner
 - `assets/fonts/`: Schrift Lato, lokal eingebunden (keine Verbindung zu Google Fonts)
 - `.htaccess`: 301 Weiterleitungen von den alten WordPress Adressen
-- `sitemap.xml`, `robots.txt`
+- `sitemap.xml`, `robots.txt`, `llms.txt` (Faktenübersicht für KI Assistenten im Hauptordner)
 
 Header, Navigation und Footer stehen in jeder Seite einzeln. Wer einen Menüpunkt ändert, muss das in allen index.html Dateien tun.
 
